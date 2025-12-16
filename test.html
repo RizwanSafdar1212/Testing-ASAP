@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ASAP Test</title>
+</head>
+<body>
+<h1>ASAP Widget Test</h1>
+
+<script type="text/javascript">
+var d=document;
+var s=d.createElement("script");
+s.type="text/javascript";
+s.defer=true;
+s.src="https://desk.zoho.com/portal/api/web/asapApp/830296000003497232?orgId=803886693";
+var t=d.getElementsByTagName("script")[0];
+t.parentNode.insertBefore(s,t);
+
+window.ZohoDeskAsapReady=function(fn){
+    var q=window.ZohoDeskAsap__asyncalls=window.ZohoDeskAsap__asyncalls||[];
+    window.ZohoDeskAsapReadyStatus ? fn && fn() : fn && q.push(fn);
+};
+</script>
+
+<script>
+ZohoDeskAsapReady(function () {
+    ZohoDeskAsap.set("ticket.form.prefillValues", {
+        "830296000000006907>&&&830296000000074011": {
+            "contact_email": { defaultValue: "test@example.com" },
+            "contact_name": { defaultValue: "Test User" }
+        }
+    });
+});
+
+</script>
+
+</body>
+</html>
